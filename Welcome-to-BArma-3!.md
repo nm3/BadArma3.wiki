@@ -22,7 +22,14 @@ Non-essential but good quality-of-life tips:
 
 ##Interaction
 -**Instead of a use key, there is an addaction menu!** Use mouse scroll to access this menu. For example, if you want to open a door, then go up to it and open the addaction menu. Middle click to do the selected action.  
--**There are also the AGM interaction menus.** Badgers use a mod called AGM to expand upon the basic Arma 3 gameplay. To use AGM interactions, press Right Windows or the Application Key. These buttons will open up the AGM interaction menus. Left-click what you want to do.  
+-**There are also the AGM interaction menus.** Badgers use a mod called AGM to expand upon the basic Arma 3 gameplay. To use AGM interactions, press Right Windows or the Application Key. These buttons will open up the AGM interaction menus. Left-click what you want to do. Typical functions are:  
+--Medical healing (explained in further detail later on)  
+--Dragging or carrying unconscious units  
+--Replacing car tires  
+--Repacking magazines  
+--Joining other groups  
+--Setting unit color in group  
+--Gestures
 
 ##Communication
 -**Select chat channels with , or . and chat with /**  
@@ -32,12 +39,8 @@ Non-essential but good quality-of-life tips:
 --Switch current radio with Alt+Shift+Caps Lock.  
 --Talk into specific radios with Shift/Alt/Ctrl+Caps Lock.  
 
-##Misc.
--**You can look around by holding Alt.** You may think what's the point, but it's helpful when you're moving in a direction, have a weapon deployed, or in a vehicle. Double tap Alt to lock yourself into freelook.  
--**You can zoom in by holding right-click.** This is to simulate peripheral vision.  
--**You can raise and lower your gun.** Double tap Ctrl to do this. Moving around with your gun lowered is slightly slower than it is with it raised, but it fatigues less.  
-
 ##Combat
+-**You can zoom in by holding right-click.** This is to simulate peripheral vision.  
 -**Hold breath to make your shots more accurate for a little while.** You can't do this forever! Remember to breathe!  
 -**There are ballistics in this game so you will have to adjust your sights!** Bullet drops. Use Page Up or Page Down to adjust your sights for the range you are trying to hit.  
 -**There is wall penetration.** You can shoot through walls. The stronger your ammo, the more it can punch through.  
@@ -65,12 +68,21 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 -**Remember to how to use handbrakes (X)!** If you need to break fast, then use handbrakes! Very helpful if you don't want to explode in a fiery mess!  
 -**You can deploy countermeasures with C.** Land vehicles may have smoke grenades to shoot out. Air vehicles have flares.
 
+##Misc.
+-**You can look around by holding Alt.** You may think what's the point, but it's helpful when you're moving in a direction, have a weapon deployed, or in a vehicle. Double tap Alt to lock yourself into freelook.  
+-**You can raise and lower your gun.** Double tap Ctrl to do this. Moving around with your gun lowered is slightly slower than it is with it raised, but it fatigues less.  
+-**Switch guns by pressing number keys like your typical FPS.** You may think no shit, but in Arma, things are different. The number keys originally were for team management and commanding AI units. AGM changes the number keys to be something more conventional and it's cool as the mod also takes over the team management functions that we use and we usually don't play with commandable friendly AI units. You don't have to worry about what I just written here at all unless you're a leader in some mission that calls for Custom Radio or Support functions. In that case, you would have to disable AGM's disable command menu function and use some other bindings to switch weapons.  
+-**Holster guns by pressing 0** Also added by AGM. Makes you really fast and barely fatigue. The only problem is that taking out a gun takes a while and that's no good if you get jumped by the enemy.  
+-**Salute with \**  
+-**Sit down with '**  
+
 ##Gun's, Ammo, and Armor
 -**Gun type matters.** Use the right gun for the right job. Usually what guns you get is determined by the mission and role.  
 --Submachineguns are good for close quarters.  
 --Assault rifles are bread and butter.  
 --Marksman / Sniper is good for longer distances.  
 --Machineguns are heavy and bulky and great for spraying and praying.  
+--Anti-tank/air to take down vehicles.  
 The bigger and heavier the gun, the more sway you will have.  
 -**Ammo type matters.** Use the right ammo for the right job.  
 --Balls are the bread and butter.  
@@ -109,5 +121,9 @@ What roles are available and their composition depends on the mission, but you w
 -**Mortar**  
 -**Assistants** They accompany the above roles by carrying extra ammo and by helping them adjust their aim. As a newbie, you may also end up in this role.  
 -**Vehicle Crew/Pilots**  
-
-
+  
+#Next  
+If you want to take a baby step into Arma 3, then try the following:  
+-**Virtual Arsenal** Try out any gun or vehicle or armor or item in the game.  
+-**Virtual Training** Lessons for the various parts of Arma. This breaks if you have mods on. Play this without any mods enabled.  
+-**Bootcamp** Go through a short tutorial and introduction missions. This breaks if you have mods on. Play this without any mods enabled.  
