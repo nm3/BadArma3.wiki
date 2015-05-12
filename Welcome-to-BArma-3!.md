@@ -110,8 +110,8 @@ The bigger and heavier the gun, the more sway you will have. Sway only really ma
 --Tracers help you see where your bullets are landing or coordinate with your teammates.  
 --Subsonic rounds do not produce supersonic cracks, but they are weaker and have a greater bullet drop.   
 -**There are weapon attachments.** You can add or remove...  
---optics -You may switch between ironsights and optics with Ctrl+Right Click. You may zoom in with Numpad + and -.  
---lasers/flashlights -Turn them on by pressing L.  
+--optics (You may switch between ironsights and optics with Ctrl+Right Click. You may zoom in with Numpad + and -)  
+--lasers/flashlights (Turn them on by pressing L.)  
 --bipods (some weapons have them permanently attached)  
 --silencers/flash suppressors  
 You can't do the same for grenade launchers for some reason.  
@@ -203,6 +203,7 @@ What roles are available and their composition depends on the mission, but you w
 -**Helicopter** Comes in transport or attack flavors. Can sling-load and transport other vehicles. As a passenger, you might be able to fire from vehicle.  
 -**Boat** Either baby inflatable assault boats or machinegun boats.  
 -**Seal Delivery Vehicle** Baby submarine that can carry up to 4 units.  
+-**Mech** Yes, we have them. Unfortunately, they are too buggy to use.  
 
 ##Joining the Server
 1)**When you first join the server and no misson is playing, the screen will be at the mission select screen.** Players can then vote on which mission they want to play. Badgers don't do that though, so sit tightly until an admin selects a mission to play. If you want to play a particular mission, then feel free to suggest it to everyone else playing through Teamspeak.  
