@@ -127,3 +127,4 @@ If you want to take a baby step into Arma 3, then try the following:
 -**Virtual Arsenal** Try out any gun or vehicle or armor or item in the game.  
 -**Virtual Training** Lessons for the various parts of Arma. This breaks if you have mods on. Play this without any mods enabled.  
 -**Bootcamp** Go through a short tutorial and introduction missions. This breaks if you have mods on. Play this without any mods enabled.  
+-http://ttp3.dslyecxi.com/ For army man tactics. It's a good read if you want to be a good player.
