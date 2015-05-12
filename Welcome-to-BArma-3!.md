@@ -17,6 +17,7 @@ Non-essential but good quality-of-life tips:
 
 ##Movement
 -**Crouch and prone is different!** There is no hold crouch / prone in this game! Think of crouch and prone as part of a **stance system**.  
+--Crouch with X, and prone with Z.  
 --You can adjust your stances to intermediate states between standing, crouched, and prone with Ctrl+W or Ctrl+S.  
 --You can also adjust yourself left and right with Ctrl+W or Ctrl+D.  
 --You can lean left and right on top of all this too with Q and E.  
