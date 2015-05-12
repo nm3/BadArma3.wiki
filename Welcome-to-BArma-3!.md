@@ -34,10 +34,13 @@ Non-essential but good quality-of-life tips:
 ##Communication
 -**Select chat channels with , or . and chat with /**  
 -**You can place markers on the map.** While in the map, double click to create a marker. Visibility of the marker is affected by which chat channel you are in. You can also Shift+Left Click to place a marker that shows up in-game.  
+-**Use the Teamspeak Push-to-Talk key to talk locally.** With the power of ACRE, everyone in your immediate area can hear you, even enemy AI!  
+-**Hold Tab to open your speech volume setting.** Use mouse wheel to adjust it.  
 -**Talk into the radio with Caps Lock.** Added by ACRE mod.  
 --Configure your radio with Ctrl+Alt+Caps Lock.  
 --Switch current radio with Alt+Shift+Caps Lock.  
 --Talk into specific radios with Shift/Alt/Ctrl+Caps Lock.  
+Note that talking into your radio also makes you talk locally. You can adjust your speech volume to reduce how loud you are locally.
 
 ##Combat
 -**You can zoom in by holding right-click.** This is to simulate peripheral vision.  
@@ -47,7 +50,9 @@ Non-essential but good quality-of-life tips:
 -**There is weapon resting.** If you have played Red Orchestra, then you are familiar with this. If you get close to something you can rest on, then you will automatically rest your gun and get less swaying/recoil. There is an indicator in the upper-right that this is active.  
 -**You can deploy your gun.** By default this is bound to C. You can deploy your gun onto something whether you have a bipod or not. There isn't much of a benefit without a bipod as the only advantage is being able to shoot at weird angles. (Any benefits gained while deployed without bipod are from weapon resting, so generally just use that instead.) Deploying with a bipod DOES add benefits against swaying/recoil, so generally you should only deploy if you have a bipod.  
 -**Switch firing modes with F.** Depending on the gun, you can switch between single-shot, burst, and full-auto. If your gun has a grenade launcher, you can switch into that too. With grenade launchers, you can shoot grenades, smoke grenades, and flares.  
--**You can throw grenades at any time.** You don't have to switch into a grenade "weapon" to use them. Just use the throw grenade button. You can also switch which grenade you want to use. You get a choice between  --offensive grenades (lighter, smaller AOE)  
+-**Switch ammo type with addaction menu.** If you have multiple ammo types for your current weapon, then the other types will show up in the addaction menu.  
+-**You can throw grenades at any time.** You don't have to switch into a grenade "weapon" to use them. Just use the throw grenade button. You can also switch which grenade you want to use. You get a choice between  
+--offensive grenades (lighter, smaller AOE)  
 --defensive grenades (heavier, bigger AOE)  
 --smoke grenades  
 --stun grenades (added by mods)
@@ -74,7 +79,19 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 -**Switch guns by pressing number keys like your typical FPS.** You may think no shit, but in Arma, things are different. The number keys originally were for team management and commanding AI units. AGM changes the number keys to be something more conventional and it's cool as the mod also takes over the team management functions that we use and we usually don't play with commandable friendly AI units. You don't have to worry about what I just written here at all unless you're a leader in some mission that calls for Custom Radio or Support functions. In that case, you would have to disable AGM's disable command menu function and use some other bindings to switch weapons.  
 -**Holster guns by pressing 0** Also added by AGM. Makes you really fast and barely fatigue. The only problem is that taking out a gun takes a while and that's no good if you get jumped by the enemy.  
 -**Salute with \**  
--**Sit down with '**  
+-**Sit down with '** These gestures aren't necessary but they're great for goofing about.  
+
+##Inventory
+-**Press I to open your inventory.** This is also how you open crates.  
+--Rebinding this to G is a good idea. You might run out of ammo in the heat of battle and end up having to loot corpses for them, so it's nice to have it bound to an easy to reach key.  
+-**You have three places to store items.**  
+--Clothing  
+--Vest  
+--Backpack  
+---Anyone can open your backpack and take or place items. To open someone's backpack, use the addaction menu on it.  
+-**You can hold left-click and drag items around.**  
+-**Right-click to equip items or switch items between the ground/crate and your inventory.**  
+-**There is a tab to switch between the ground and the crate.** Click it. You can also drag and drop items onto those tabs.  
 
 ##Gun's, Ammo, and Armor
 -**Gun type matters.** Use the right gun for the right job. Usually what guns you get is determined by the mission and role.  
@@ -83,16 +100,17 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 --Marksman / Sniper is good for longer distances.  
 --Machineguns are heavy and bulky and great for spraying and praying.  
 --Anti-tank/air to take down vehicles.  
-The bigger and heavier the gun, the more sway you will have.  
+The bigger and heavier the gun, the more sway you will have. Sway only really matters in close combat.  
 -**Ammo type matters.** Use the right ammo for the right job.  
 --Balls are the bread and butter.  
 --Tracers help you see where your bullets are landing or coordinate with your teammates.  
 --Subsonic rounds do not produce supersonic cracks, but they are weaker and have a greater bullet drop.   
 -**There are weapon attachments.** You can add or remove...  
---optics  
---lasers/flashlights  
+--optics -You may be able to switch between ironsights and optics with Ctrl+Right Click.  
+--lasers/flashlights -Turn them on by pressing L.  
 --bipods  
 --silencers/flash suppressors  
+You can't do the same for grenade launchers for some reason.  
 -**There are varying body armor types.** Usually what armor you get is determined by the mission. Generally, there's three classes of body armor:  
 --unarmored  
 --light armor  
@@ -106,21 +124,60 @@ They all have varying weight and load amounts and whatever.
 -**Watch** We should use this for once.  
 -**Binoculars** Generally leaders and assistant roles get this.  
 -**Rangefindger** Like binoculars, but they tell you how far away things are. Use Numpad + and - to zoom in and out.  
--**Radios** Added by ACRE mod. Generally, there are two radios used: a 343 and a 148. 343 is usually reserved for the smaller fireteam level and 148 for the broader platoon level. Everyone usually gets a 343, but only leaders get a 148.  
+-**Nightvision Goggles** Press N to activate. Press Alt+Page Up/Down to adjust brightness.  
+-**Radios** Added by ACRE mod. Generally, there are two radios used: a 343 and a 148. Everyone usually gets a 343, but only leaders get a 148.  
+--343 is usually reserved for the smaller fireteam level.  
+--148 is for the broader platoon level.  
+-**Mine Detector** As long as it is in your inventory, it automatically detects mines as a red triangle.  
+-**Medical**  
+--First Aid Kit -Basic Arma 3 item that converts into a few bandages when picked up.  
+--Bandages  
+--Morphine  
+--Epinephrine  
+--Blood bags  
 
 ##Roles
 What roles are available and their composition depends on the mission, but you will see the following:  
 -**Rifleman** The most basic role. As a newbie, this is where you will most likely end up.  
 -**Medic** Carries medical equipment and has access to better medical functions, such as faster healing and reviving.  
--**Leaders** Either at the fireteam level or at the platoon level. They carry grenade launchers and squad-level radios. Listen to what they have to say!  
 
-###Specialized Roles
--**Autorifleman/Machinegunner**  
+###Weapon Roles
+-**Autorifleman/Medium machinegunner**  
+--Autorifleman uses lighter, weaker rounds  
+--Machinegunner uses heavier, stronger rounds.  
 -**Anti-tank**  
--**Anti-air**   
--**Mortar**  
+--AT Rifleman usually carries a disposable launcher.  
+--Medium AT carries a reusable one. May have lock-on capabilities depending on the weapon.  
+-**Anti-air** Carries a missile launcher that can lock onto vehicles.  
+-**Heavy machinegunner** Deployed weapon. Requires an assistant to set up the weapon.  
+-**Heavy anti-tank/air** Deployed weapon. Requires an assistant to set up the weapon.  
+-**Mortar** Requires an assistant to set up the weapon. They can deploy HE/smoke shells or flares. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
 -**Assistants** They accompany the above roles by carrying extra ammo and by helping them adjust their aim. As a newbie, you may also end up in this role.  
--**Vehicle Crew/Pilots**  
+-**Marksman/Sniper**  
+--Marksman operates at the squad level and sticks with the squad, attacking anything that's long-distance. They wear the same uniforms as the rest of their squad.  
+--Snipers are the glorified types that operate by themselves, usually with the help of a spotter. They wear camouflage Ghillie suits.  
+
+###Specialized Roles  
+-**Engineer** Carries a toolkit and mine detector. Can repair vehicles and disarm mines. Comes in other variants:  
+--Repair Specialist  
+--Explosive Specialist  
+-**UAV Operator** New to Arma 3. They start out with a little UAV helicopter that can scout around. They can also control other UAVs should the mission provide them.   
+-**Vehicle Crewman (Commander/Gunner/Driver)** The most experienced player goes into the commander role with the least experienced in the driver role. If there isn't enough crewman, the commander role can usually be discarded.  
+-**Pilots/Co-pilots/Crew Chief** We don't usually have the numbers to necessitate anything more than a pilot, but the roles can be there.  
+
+###Leadership Roles
+-**Leaders** Either at the fireteam level or at the platoon level. They carry grenade launchers and squad-level radios. Listen to what they have to say!  
+-**Platoon Sargeant** They act as the second-in-command for the platoon leader, advising him and his officer training what life is really like on the battlefield. They also help do the micromanaging of the platoon while the platoon leader can worry about the higher-level tactics. This role is being phased out as we do not have the numbers to make him necessary.  
+-**Forward Air Controller/Joint Terminal Attack Controller** This role rarely shows up at our relatively low numbers, but they coordinate close air support.  
+
+#Vehicle Types
+-**Car/Truck** Basic infantry transport. As a passenger, you might be able to fire from vehicle.  
+-**Technical** Toyota Hiluxes with heavy machineguns in the back. They may have anti-tank weapons instead.  
+-**Armoured Personnel Carrier**  
+-**Tank**  
+-**Helicopter** Comes in transport or attack flavors. Can sling-load and transport other vehicles. As a passenger, you might be able to fire from vehicle.  
+-**Boat** Either baby inflatable assault boats or machinegun boats.  
+-**Seal Delivery Vehicle** Baby submarine that can carry up to 4 units.  
   
 #Next  
 If you want to take a baby step into Arma 3, then try the following:  
