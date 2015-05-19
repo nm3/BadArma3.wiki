@@ -1,3 +1,5 @@
-Welcome to the BadArma3 wiki!
+Welcome to the BadArma3 wiki!  
 
-This repo will be where I will put in my mission template files. This wiki will also contain tips and tricks.
+This repo will be where I will put in my mission template files.  
+
+You want tips and tricks on how to be a good army man? Look here: https://github.com/Kieranator/BadArma/wiki
