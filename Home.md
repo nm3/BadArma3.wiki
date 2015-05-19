@@ -1,4 +1,4 @@
-Welcome to the BadArma3 wiki!  
+Welcome to my fursonal BadArma3 wiki!  
 
 This repo will be where I will put in my mission template files.  
 
